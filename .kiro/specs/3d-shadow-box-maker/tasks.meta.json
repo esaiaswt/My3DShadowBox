@@ -1,0 +1,1061 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "Running `pip install -r requirements.txt` in a clean Python 3.11 env succeeds": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120574201
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120590598
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120830184
+      }
+    ],
+    "Logger writes to both console and `logs/shadowbox.log`": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120574451
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120839148
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120845110
+      }
+    ],
+    "`.env` is listed in `.gitignore`": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120574563
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120850072
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120855293
+      }
+    ],
+    "All config constants match values defined in requirements": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120574613
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120860207
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120865227
+      }
+    ],
+    "PNG, JPG, WEBP files load successfully": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120574667
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120875500
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121304571
+      }
+    ],
+    "Files > 20 MB are rejected with descriptive error": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120574715
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121310409
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121315339
+      }
+    ],
+    "Non-image files are rejected with format listing": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120574764
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121320540
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121325843
+      }
+    ],
+    "Images < 50px minimum dimension are rejected": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120574827
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121330632
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121335542
+      }
+    ],
+    "RGBA images are flattened to RGB over white": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120574898
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121340750
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121345757
+      }
+    ],
+    "Images > 600px max dimension are downscaled proportionally": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120574949
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121350544
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121357118
+      }
+    ],
+    "Output is single-channel uint8 (0–255)": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120574995
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121363712
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121369402
+      }
+    ],
+    "Output dimensions equal input dimensions": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575059
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121374220
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121378922
+      }
+    ],
+    "Cached results returned on identical input": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121449025
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121462294
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121466934
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121484530
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787124791568
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787124808843
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787124826779
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787124837395
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787124848404
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787124861004
+      }
+    ],
+    "Bilateral filter parameters match spec (d=9, sigmaColor=75, sigmaSpace=75)": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575185
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121421610
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121426508
+      }
+    ],
+    "Returns exactly N binary masks": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575232
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787121528738
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122207735
+      }
+    ],
+    "Last mask is always solid (backplate)": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575294
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122213496
+      }
+    ],
+    "Dark=Foreground: darker pixels appear in earlier layers": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575342
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122214431
+      }
+    ],
+    "Light=Foreground: brighter pixels appear in earlier layers": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575391
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122215229
+      }
+    ],
+    "Masks are cumulative (each layer includes all previous regions)": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575464
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122216230
+      }
+    ],
+    "Contours with area < 4px are discarded": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575545
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122217322
+      }
+    ],
+    "Hierarchy correctly assigns holes to parent polygons": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575595
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122223394
+      }
+    ],
+    "All returned polygons satisfy `polygon.is_valid == True`": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575646
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122224386
+      }
+    ],
+    "Invalid polygons after buffer(0) repair are discarded with warning log": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575694
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122225455
+      }
+    ],
+    "Empty layers produce empty geometry collection with info log": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575745
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122226431
+      }
+    ],
+    "All panels share identical outer X × Y dimensions": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575793
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122227398
+      }
+    ],
+    "Art geometry is clipped to inner frame edge": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575843
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122228217
+      }
+    ],
+    "Border width correctly adds to both sides": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575893
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122233383
+      }
+    ],
+    "Height auto-calculates from image aspect ratio per DD-2": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575942
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122234428
+      }
+    ],
+    "Floating islands correctly identified (no shared boundary with frame)": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120575992
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122235278
+      }
+    ],
+    "Bridge straps connect island to nearest frame point": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576043
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122238429
+      }
+    ],
+    "Nearest-N rerouting tries 3 alternative frame points on intersection": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576094
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122238746
+      }
+    ],
+    "Islands flagged for manual review after 3 failed rerouting attempts": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576146
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122238820
+      }
+    ],
+    "Removed islands are deleted without affecting other geometry": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576192
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122244603
+      }
+    ],
+    "Extruded meshes are watertight and manifold": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576240
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122246718
+      }
+    ],
+    "Repair is attempted on invalid meshes": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576289
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122246767
+      }
+    ],
+    "Multi-region panels produce single combined mesh": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576330
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122247483
+      }
+    ],
+    "Decimated previews respect face budget": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576377
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122248448
+      }
+    ],
+    "Housing internal dimensions match panel size + 2× wall thickness": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576443
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122257829
+      }
+    ],
+    "Slot widths equal panel thickness + configured tolerance": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576499
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122258290
+      }
+    ],
+    "Total depth matches formula calculation": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576545
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122258346
+      }
+    ],
+    "LED channel included only when toggle is ON": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576607
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122258412
+      }
+    ],
+    "Both meshes are watertight and manifold": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576663
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122259177
+      }
+    ],
+    "No overhang angles exceed 45° from vertical": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576739
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122260171
+      }
+    ],
+    "2D previews show correct binary masks with labels": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576790
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122265698
+      }
+    ],
+    "3D view renders without OpenGL/X11 dependencies": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576849
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122266761
+      }
+    ],
+    "Adjacent panels have visually distinct colors": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576907
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122267679
+      }
+    ],
+    "User can rotate, zoom, pan the 3D scene": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120576959
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122268692
+      }
+    ],
+    "Single panel rendered at Z=0 without spacing": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577007
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122269640
+      }
+    ],
+    "Preview meshes are decimated (≤50k total faces)": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577062
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122270810
+      }
+    ],
+    "ZIP contains correct number of STL files (N panels + enclosure + lid)": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577114
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122276341
+      }
+    ],
+    "Layer naming follows DD-4 convention": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577171
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122277268
+      }
+    ],
+    "ZIP filename follows DD-5 convention": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577222
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122278163
+      }
+    ],
+    "README_3DPRINT.txt contains assembly sequence and print settings": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577265
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122279462
+      }
+    ],
+    "Progress callback called once per file": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577311
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122280316
+      }
+    ],
+    "Failed export displays error identifying failed step": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577364
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122281316
+      }
+    ],
+    "Shutdown terminates the Streamlit process": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577414
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122286883
+      }
+    ],
+    "Warning message displayed before termination": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577462
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122287791
+      }
+    ],
+    "Fallback to os._exit(0) on failure": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577508
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122288696
+      }
+    ],
+    "No keyboard library dependency": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577559
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122289596
+      }
+    ],
+    "All controls in sidebar, grouped with headers": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577610
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122309714
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122654470
+      }
+    ],
+    "Main area contains only upload, previews, 3D view, export": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577657
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122655525
+      }
+    ],
+    "Session state persists across re-runs": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577707
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122656339
+      }
+    ],
+    "Height auto-calculates from width and image aspect ratio": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577757
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122657314
+      }
+    ],
+    "Swap button switches between width/height input mode": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577808
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122658279
+      }
+    ],
+    "Advanced tolerance shows warning label": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577859
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122665563
+      }
+    ],
+    "Shutdown button positioned after all controls": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577914
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122666234
+      }
+    ],
+    "Full pipeline executes end-to-end from upload to export": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120577963
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122667256
+      }
+    ],
+    "Parameter changes only recompute affected downstream stages": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120578009
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122668237
+      }
+    ],
+    "Progress bars display during contour extraction, extrusion, and export": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120578057
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122669146
+      }
+    ],
+    "Floating Island UI allows per-island decisions": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120578143
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122670010
+      }
+    ],
+    "Export produces downloadable ZIP via st.download_button": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120578194
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122678024
+      }
+    ],
+    "Errors display in UI and preserve previous state": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120578256
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122676376
+      }
+    ],
+    "Session state persists uploaded image and computed results": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120578312
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122677048
+      }
+    ],
+    "Application runs without error on test images": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120578362
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787122689481
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787124771430
+      }
+    ],
+    "Edge cases handled gracefully with appropriate messages": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120578412
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787124772232
+      }
+    ],
+    "Memory stays under 2 GB for worst case": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120578464
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787124773283
+      }
+    ],
+    "No GPU/X11 dependencies in import chain": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120578515
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787124773937
+      }
+    ],
+    "README accurately documents all features and setup": [
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787120578563
+      },
+      {
+        "executionId": "7a5a55ac-ad59-4567-8775-c42f26d889dd",
+        "chatSessionId": "sess_642fc551-7c5b-46dc-b612-8831e378456f",
+        "timestamp": 1787124774778
+      }
+    ]
+  }
+}
