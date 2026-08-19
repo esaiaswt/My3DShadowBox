@@ -19,12 +19,12 @@ logger = logging.getLogger("shadowbox")
 def render_2d_previews(masks: list[np.ndarray], num_layers: int) -> None:
     """Display binary masks side-by-side using Streamlit columns.
 
-    Each mask is labeled with its layer number and the luminance range
-    it represents. Handles the zero-layer edge case with an info message.
+    Each mask is labeled with its layer number. Handles the zero-layer
+    edge case with an info message.
 
     Args:
         masks: List of binary masks (uint8, values 0 or 255), one per layer.
-        num_layers: Total number of layers (used for luminance range labels).
+        num_layers: Total number of layers.
     """
     logger.info(f"Rendering 2D previews for {len(masks)} layers")
 
@@ -32,8 +32,6 @@ def render_2d_previews(masks: list[np.ndarray], num_layers: int) -> None:
         st.info("No layers to preview. Upload an image and adjust the panel count.")
         logger.debug("Zero layers provided to render_2d_previews")
         return
-
-    band_width = 256 / num_layers
 
     # Display masks in rows of up to 4 columns
     cols_per_row = min(4, len(masks))
@@ -45,11 +43,9 @@ def render_2d_previews(masks: list[np.ndarray], num_layers: int) -> None:
         for col_idx, mask in enumerate(row_masks):
             layer_idx = row_start + col_idx
 
-            # Calculate luminance range for label
+            # Label: layer number, last layer is backplate
             if layer_idx < num_layers - 1:
-                low = int(layer_idx * band_width)
-                high = int((layer_idx + 1) * band_width) - 1
-                label = f"Layer {layer_idx + 1} (L: {low}–{high})"
+                label = f"Layer {layer_idx + 1}"
             else:
                 label = f"Layer {layer_idx + 1} (Backplate)"
 
