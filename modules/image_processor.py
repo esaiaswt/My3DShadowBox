@@ -170,3 +170,43 @@ def preprocess(image: np.ndarray) -> np.ndarray:
     )
 
     return grayscale
+
+
+@st.cache_data
+def posterize(luminance_map: np.ndarray, num_layers: int) -> np.ndarray:
+    """Quantize a grayscale luminance map to N discrete levels (posterize).
+
+    Reduces the continuous 0-255 grayscale to exactly num_layers distinct
+    values. This produces cleaner contour boundaries with fewer tiny
+    disconnected fragments, resulting in simpler geometry for 3D extrusion.
+
+    Each pixel is assigned to the nearest level center based on equal-width
+    bands across the 0-255 range.
+
+    Args:
+        luminance_map: 8-bit single-channel grayscale array (shape H x W).
+        num_layers: Number of discrete levels to quantize to.
+
+    Returns:
+        Posterized 8-bit grayscale array with exactly num_layers unique values.
+    """
+    logger.info(f"Posterizing luminance map to {num_layers} levels")
+
+    # Create N equal-width bands and assign each pixel to its band's center value
+    band_width = 256.0 / num_layers
+
+    # Quantize: floor(pixel / band_width) gives band index, then map to center
+    band_indices = np.floor(luminance_map.astype(np.float32) / band_width).astype(np.uint8)
+    # Clamp to valid range (in case pixel == 255)
+    band_indices = np.clip(band_indices, 0, num_layers - 1)
+
+    # Map each band index to the center value of that band
+    centers = ((band_indices.astype(np.float32) + 0.5) * band_width).astype(np.uint8)
+
+    unique_levels = np.unique(centers)
+    logger.debug(
+        f"Posterization complete: {len(unique_levels)} unique levels, "
+        f"values={unique_levels.tolist()}"
+    )
+
+    return centers

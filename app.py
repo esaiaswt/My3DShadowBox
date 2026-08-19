@@ -14,7 +14,7 @@ from shapely.geometry import GeometryCollection, MultiPolygon, Polygon
 
 from config import AppConfig
 from modules.logger_config import setup_logging
-from modules.image_processor import validate_and_load, preprocess
+from modules.image_processor import validate_and_load, preprocess, posterize
 from modules.slicing_engine import slice_layers
 from modules.geometry_pipeline import (
     extract_contours,
@@ -342,7 +342,9 @@ if st.session_state["luminance_map"] is not None:
     luminance_map = st.session_state["luminance_map"]
 
     try:
-        masks = slice_layers(luminance_map, num_layers, invert)
+        # Posterize the luminance map to N discrete levels for cleaner geometry
+        posterized = posterize(luminance_map, num_layers)
+        masks = slice_layers(posterized, num_layers, invert)
         st.session_state["layer_masks"] = masks
         logger.debug(f"Slicing complete: {len(masks)} masks generated")
     except Exception as e:
