@@ -174,39 +174,53 @@ def preprocess(image: np.ndarray) -> np.ndarray:
 
 @st.cache_data
 def posterize(luminance_map: np.ndarray, num_layers: int) -> np.ndarray:
-    """Quantize a grayscale luminance map to N discrete levels (posterize).
+    """Quantize a grayscale luminance map to N discrete levels using k-means clustering.
 
-    Reduces the continuous 0-255 grayscale to exactly num_layers distinct
-    values. This produces cleaner contour boundaries with fewer tiny
-    disconnected fragments, resulting in simpler geometry for 3D extrusion.
-
-    Each pixel is assigned to the nearest level center based on equal-width
-    bands across the 0-255 range.
+    Uses k-means to find the N natural color groupings in the image rather
+    than equal-width bands. This ensures that pixels of the same visual color
+    (e.g., all brown, all dark green) get grouped together into the same level,
+    even if their grayscale values aren't evenly distributed across 0-255.
 
     Args:
         luminance_map: 8-bit single-channel grayscale array (shape H x W).
         num_layers: Number of discrete levels to quantize to.
 
     Returns:
-        Posterized 8-bit grayscale array with exactly num_layers unique values.
+        Posterized 8-bit grayscale array with pixels assigned to their nearest
+        cluster center.
     """
-    logger.info(f"Posterizing luminance map to {num_layers} levels")
+    from scipy.cluster.vq import kmeans2
 
-    # Create N equal-width bands and assign each pixel to its band's center value
-    band_width = 256.0 / num_layers
+    logger.info(f"Posterizing luminance map to {num_layers} levels using k-means clustering")
 
-    # Quantize: floor(pixel / band_width) gives band index, then map to center
-    band_indices = np.floor(luminance_map.astype(np.float32) / band_width).astype(np.uint8)
-    # Clamp to valid range (in case pixel == 255)
-    band_indices = np.clip(band_indices, 0, num_layers - 1)
+    h, w = luminance_map.shape
+    # Flatten pixels for clustering
+    pixels = luminance_map.reshape(-1).astype(np.float32)
 
-    # Map each band index to the center value of that band
-    centers = ((band_indices.astype(np.float32) + 0.5) * band_width).astype(np.uint8)
+    # Number of bands = num_layers - 1 (last layer is solid backplate)
+    num_bands = num_layers - 1
 
-    unique_levels = np.unique(centers)
+    # Run k-means to find natural cluster centers
+    # Use minit='points' to pick initial centers from actual pixel values
+    centers, labels = kmeans2(pixels, num_bands, minit="points", iter=20)
+
+    # Sort centers from dark to light so layer ordering is consistent
+    sorted_indices = np.argsort(centers.flatten())
+    # Create mapping from old label to new sorted label
+    label_map = np.zeros(num_bands, dtype=np.int32)
+    for new_idx, old_idx in enumerate(sorted_indices):
+        label_map[old_idx] = new_idx
+    # Remap labels to sorted order
+    sorted_labels = label_map[labels]
+    sorted_centers = centers.flatten()[sorted_indices]
+
+    # Assign each pixel to its cluster center value
+    result = sorted_centers[sorted_labels].astype(np.uint8).reshape(h, w)
+
+    unique_levels = np.unique(result)
     logger.debug(
-        f"Posterization complete: {len(unique_levels)} unique levels, "
-        f"values={unique_levels.tolist()}"
+        f"K-means posterization complete: {len(unique_levels)} unique levels, "
+        f"centers={sorted_centers.astype(int).tolist()}"
     )
 
-    return centers
+    return result
